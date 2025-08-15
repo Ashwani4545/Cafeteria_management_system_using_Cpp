@@ -1,0 +1,9 @@
+salad 13.70 55
+burgers 13.70 55
+sushi 30.50 30
+tacos 13.70 55
+pizza 86.00 30
+french 113.70 55
+sandwiches 19.00 70
+pasta 42.00 80
+ice cream 25.00 55
